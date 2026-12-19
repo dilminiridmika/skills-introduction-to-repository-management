@@ -10,7 +10,6 @@ venv/          # Virtual environment for testing
 .venv
 
 # Teacher IDE settings
-.vscode/       # Ms. Rodriguez uses VS Code
 .idea/         # Mr. Chen uses PyCharm
 
 # Local development & testing
@@ -22,3 +21,5 @@ htmlcov/
 # Staff computer files
 .DS_Store      # For teachers with Macs
 Thumbs.db      # For teachers with Windows
+config.bat
+node_modules
